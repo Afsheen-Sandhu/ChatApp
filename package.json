@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "dev:server": "node server/index.js",
-    "dev:all": "concurrently \"npm:dev\" \"npm:dev:server\"",
-    "build": "next build --turbopack",
-    "start": "next start",
+    "dev": "node init && next dev --turbopack",
+    "dev:server": "node init && node server/index.js",
+    "dev:all": "node init && concurrently \"npm:dev\" \"npm:dev:server\"",
+    "build": "node init && next build --turbopack",
+    "start": "node init && next start",
     "lint": "eslint"
   },
   "dependencies": {
